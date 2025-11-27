@@ -1,0 +1,147 @@
+[
+  {
+    "title": "do exercise",
+    "explvl": 5,
+    "description": "Engage in physical activity to maintain health and fitness."
+  },
+  {
+    "title": "meditate",
+    "explvl": 4,
+    "description": "Spend quiet time focusing on breath or mindfulness to reduce stress."
+  },
+  {
+    "title": "write journal",
+    "explvl": 4,
+    "description": "Write down thoughts and experiences to process emotions and track growth."
+  },
+  {
+    "title": "wake up early",
+    "explvl": 5,
+    "description": "Start the day early to increase productivity and mental clarity."
+  },
+  {
+    "title": "clean your room",
+    "explvl": 3,
+    "description": "Tidy up personal space to create a clean and focused environment."
+  },
+  {
+    "title": "do some stretch",
+    "explvl": 3,
+    "description": "Perform stretching exercises to increase flexibility and reduce tension."
+  },
+  {
+    "title": "limit screentime",
+    "explvl": 5,
+    "description": "Reduce digital consumption to enhance mental health and productivity."
+  },
+  {
+    "title": "study math",
+    "explvl": 5,
+    "description": "Study and practice math concepts to improve analytical thinking and problem-solving."
+  },
+  {
+    "title": "code something",
+    "explvl": 5,
+    "description": "Write code regularly to build software skills and reinforce learning."
+  },
+  {
+    "title": "track calories",
+    "explvl": 5,
+    "description": "Track the calories you consume daily to manage your diet and health goals."
+  },
+  {
+    "title": "play fun games",
+    "explvl": 1,
+    "description": "Engage in light gaming to take a mental break and have fun."
+  },
+  {
+    "title": "listen to music",
+    "explvl": 1,
+    "description": "Enjoy your favorite music to boost your mood and unwind."
+  },
+  {
+    "title": "call a friend",
+    "explvl": 1,
+    "description": "Catch up with someone close to maintain social bonds and feel supported."
+  },
+  {
+    "title": "watch docu",
+    "explvl": 2,
+    "description": "Learn something new while relaxing through an educational film."
+  },
+  {
+    "title": "doodle freely",
+    "explvl": 2,
+    "description": "Express yourself creatively through simple drawings or sketches."
+  },
+  {
+    "title": "read fiction",
+    "explvl": 2,
+    "description": "Read engaging stories to stimulate imagination and relax the mind."
+  },
+  {
+    "title": "walk in nature",
+    "explvl": 3,
+    "description": "Spend time outdoors to refresh your mind and connect with nature."
+  },
+  {
+    "title": "cook something",
+    "explvl": 3,
+    "description": "Try a new recipe and enjoy the reward of your own creation."
+  },
+  {
+    "title": "learn a word",
+    "explvl": 4,
+    "description": "Expand your vocabulary with one new word each day."
+  },
+  {
+    "title": "breathe deeply",
+    "explvl": 4,
+    "description": "Use guided breathing techniques to calm your nervous system."
+  },
+  {
+    "title": "watch short clips",
+    "explvl": 1,
+    "description": "Take a quick break with light-hearted, funny videos to lift your mood."
+  },
+  {
+    "title": "scroll memes",
+    "explvl": 1,
+    "description": "Browse memes for a quick hit of humor and stress relief—use in moderation."
+  },
+  {
+    "title": "take a nap",
+    "explvl": 2,
+    "description": "Recharge with a 15–30 minute nap to improve focus and energy levels."
+  },
+  {
+    "title": "listen podcast",
+    "explvl": 2,
+    "description": "Tune into an entertaining or educational podcast while relaxing or walking."
+  },
+  {
+    "title": "sketch freely",
+    "explvl": 2,
+    "description": "Free-draw whatever comes to mind as a way to unwind creatively without structure."
+  },
+  {
+    "title": "organize desk",
+    "explvl": 3,
+    "description": "Clear and organize your workspace to reduce visual clutter and boost focus."
+  },
+  {
+    "title": "read non-fiction",
+    "explvl": 4,
+    "description": "Read biographies, essays, or informative texts to gain insight and broaden perspective."
+  },
+  {
+    "title": "plan your tasks",
+    "explvl": 4,
+    "description": "Review tasks and schedule upcoming deadlines to stay organized and reduce anxiety."
+  },
+  {
+    "title": "review flashcards",
+    "explvl": 5,
+    "description": "Go over key concepts or vocabulary using flashcards to reinforce memory."
+  }
+]
